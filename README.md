@@ -11,8 +11,6 @@
 
 - Técnica em **Análise e Desenvolvimento de Sistemas**
 - Cursando **Engenharia da Computação** no Centro de Informática da UFPE
-- Participei do **ColaBora**, projeto de extensão da UFPE que incentiva meninas e mulheres a entrarem em STEM
-- Nas horas vagas: ler!
 
 ### Tecnologias
 
