@@ -1,28 +1,28 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,100:a855f7&height=160&section=header&text=Marília%20Sofia&fontColor=ffffff&fontSize=48&animation=fadeIn" width="100%" alt="Marília Sofia">
 
-<h1 align="center">Oi, eu sou a Marília Sofia 💜</h1>
+<h1 align="center">Oi, eu sou a Marília Sofia</h1>
 <p align="center">
   <i>Técnica em Análise e Desenvolvimento de Sistemas • Estudante de Engenharia da Computação no CIn/UFPE</i>
 </p>
 
 ---
 
-### 🌱 Sobre mim
+### Sobre mim
 
-- 🎓 Técnica em **Análise e Desenvolvimento de Sistemas**
-- 💻 Cursando **Engenharia da Computação** no Centro de Informática da UFPE
-- 👩‍🔬 Participei do **ColaBora**, projeto de extensão da UFPE que incentiva meninas e mulheres a entrarem em STEM
-- 📚 Nas horas vagas: ler!
+- Técnica em **Análise e Desenvolvimento de Sistemas**
+- Cursando **Engenharia da Computação** no Centro de Informática da UFPE
+- Participei do **ColaBora**, projeto de extensão da UFPE que incentiva meninas e mulheres a entrarem em STEM
+- Nas horas vagas: ler!
 
-### 🛠️ Tecnologias
+### Tecnologias
 
 <p>
   <img src="https://skillicons.dev/icons?i=c,python,arduino,html,css,latex,git,github,vscode&theme=dark" alt="C, Python, Arduino, HTML, CSS, LaTeX, Git, GitHub, VS Code">
 </p>
 
-### 🚀 Projetos
+### Projetos
 
-#### 🐶 [A Cãoçada de Byte](https://github.com/Igor-Marinho21/cao_e_ossos)
+#### [A Cãoçada de Byte](https://github.com/Igor-Marinho21/cao_e_ossos)
 Jogo 2D em Python + Pygame feito em grupo para Introdução à Programação (CIn/UFPE). O jogador controla o Byte, um cachorro que precisa coletar osso, bola, coleira e comida pelo mapa e voltar para a casinha, desviando do rio e atravessando a ponte. Tem menu, cronômetro com recorde, itens que mudam de lugar, animação e sons.
 
 <p align="center">
@@ -39,7 +39,7 @@ Jogo 2D em Python + Pygame feito em grupo para Introdução à Programação (CI
 | [**IP**](https://github.com/msofiaf/IP-) | Minhas resoluções das listas de exercícios de Introdução à Programação (CIn/UFPE). | Python |
 | [**CE**](https://github.com/msofiaf/CE) | Meus exercícios de programação em C: variáveis, operadores, laços, estruturas e mais. | C |
 
-### 📫 Me encontre por aqui
+### Me encontre por aqui
 
 <p>
   <a href="https://github.com/msofiaf"><img src="https://img.shields.io/github/followers/msofiaf?label=seguidores&style=for-the-badge&color=7c3aed&logo=github" alt="seguidores"></a>
