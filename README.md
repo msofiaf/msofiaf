@@ -39,11 +39,12 @@ Jogo 2D em Python + Pygame feito em grupo para Introdução à Programação (CI
 | [**IP**](https://github.com/msofiaf/IP-) | Minhas resoluções das listas de exercícios de Introdução à Programação (CIn/UFPE). | Python |
 | [**CE**](https://github.com/msofiaf/CE) | Meus exercícios de programação em C: variáveis, operadores, laços, estruturas e mais. | C |
 
-### 📊 Estatísticas
+### 📫 Me encontre por aqui
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=msofiaf&show_icons=true&theme=midnight-purple&hide_border=true&locale=pt-br" alt="estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=msofiaf&layout=compact&theme=midnight-purple&hide_border=true&locale=pt-br" alt="linguagens mais usadas">
+<p>
+  <a href="https://github.com/msofiaf"><img src="https://img.shields.io/github/followers/msofiaf?label=seguidores&style=for-the-badge&color=7c3aed&logo=github" alt="seguidores"></a>
+  <img src="https://img.shields.io/badge/CIn-UFPE-a855f7?style=for-the-badge" alt="CIn UFPE">
+  <img src="https://img.shields.io/badge/Engenharia_da_Computa%C3%A7%C3%A3o-4c1d95?style=for-the-badge" alt="Engenharia da Computação">
 </p>
 
 ---
